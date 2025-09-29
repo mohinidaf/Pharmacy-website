@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login</title>
+</head>
+
+    <style>
+        *{
+            box-sizing: border-box;
+        }
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            background-color: #f9fafa;
+            color: #333;
+            
+            max-width: 400px;         /* limit width */
+            margin: 40px auto;        /* centers horizontally */
+            padding: 20px;
+            background: #fff;         /* card look */
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+        
+
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: px;
+            font-weight: 22bold;
+            color: #2e7d32; /* Green color */
+          }
+          
+          .logo img {
+            width: 100px;
+            height: 100px;
+          }
+        .header{
+            display: flex;
+            align-items: center;
+            padding: 20px;
+            color: rgba(240, 248, 255, 0.838);
+            text-align: center;
+            
+        }
+        .header h2 {
+            margin: 0;    
+        }
+        nav {
+            margin-top: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: #3111bf;
+            text-align: center;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.05rem;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: #f0f0f0;
+        }
+        main {
+            max-width: 600px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            color: rgb(132, 8, 132);
+            text-align: center;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+        }
+
+        label {
+            margin-bottom: 5px;
+        }
+
+        input {
+            margin-bottom: 15px;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        button {
+            padding: 10px;
+            background-color:rgb(132, 8, 132);
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color:rgb(132, 8, 132); ;
+        }
+
+        footer {
+            background-color:rgb(132, 8, 132);
+            color: white;
+            text-align: center;
+            padding: 20px 10px;
+            margin-top: 50px;
+        }
+    </style>
+    <body>
+    
+        <!-- <nav>
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="login.html">Login</a>
+            <a href="register.html">Register</a>
+        </nav> -->
+        <main>
+            <div class="header">
+                <div class="logo">
+                  <img src="/logopharma-removebg-preview.png" alt="Pharmacy Logo">
+                  </div>
+          
+                <h2 style="color: rgb(112, 2, 112); text-align:center;">Medicare Pharmacy</h2>
+          
+            </div>
+            <h2 style="text-align:left; color:#333">Login</h2>
+                <form id="login-form">
+                    <label for="login-Email">Email:</label>
+                    <input type="email" id="login-email" name="login-Email" required/>
+                    <label for="login-Password">Password</label>
+                    <input type="password" id="login-password" name="login_Password"required/>
+                <p style="text-align: left;"><a href="forgot-password.html">Forgot Password?</a></p>
+                <button type="submit">Login</button>
+                </form>
+            </section>
+
+        </main>
+        
+        <script>
+            document.getElementById('login-form').addEventListener('submit', function(event){
+                event.preventDefault();
+                alert('Login successful!');
+
+            });
+        </script>
+</body>
+</html>

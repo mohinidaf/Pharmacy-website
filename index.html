@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medicare</title>
+    <link rel="stylesheet" href="style.css">
+ 
+</head>
+<body>
+    <header>
+        <h1>Medicare Pharmacy</h1>
+        <nav>
+            <a href="register2.html">MyProfile</a>
+            <a href="#Home" onclick="scrollToSection('Home')">Home</a>
+            <a href="#Products" onclick="scrollToSection('Products')">Products</a>
+            <a href="#Cart" onclick="scrollToSection('cart')">Cart</a>
+            <a href="#About" onclick="scrollToSection('about')">About</a>
+            <a href="#Contact" onclick="scrollToSection('Contact')">Contact</a>
+        </nav>
+
+    </header>
+    <main>
+    <section id="Home" class="intro">
+        <h2>Your trusted partner for health and wellness</h2>
+   <p>Explore a wide range of medicines, supplements, and health products.</p>
+    </section>
+    <section id="carousel-section">
+        <div class="carousel" aria-label="Featured Products carousel">
+            <div class="carousel-images" id="carousel-images">
+            <img src="/supple.png" alt="Herbal supplements">
+            <img src="/shelf.jpg" alt="Medicines on shelf">
+            <img src="/vitatab.jpg" alt="Vitamin bottles">
+        <img src="/cal.jpg" alt="Vitamin bottles" />
+            <img src="/doctor.png" alt="Vitamin bottles">
+            <img src="/herbal.jpg" alt="Vitamin bottles">
+            
+        </div>
+        <div class="carousel-buttons">
+            <button class="carousel-button prev" aria-label="previous slide" onclick="prevSlide()">&lt;</button>
+            <button class="carousel-button next" aria-label="Next slide" onclick="nextSlide()">&gt;</button>
+        </div>
+        
+    </div>
+    </section>
+    <section id="Products">
+        <h2 style="text-align: center; color:  rgb(132, 8, 132); margin:bottom 20px">Our Products</h2>
+        <div class="Product-grid">
+            <div class="Product-Card">
+                <img class="product-image" src="/Paracetamol.webp" alt="Pain relief tablets" />
+                <div class="Product-info">
+                    <h3>Paracetamol</h3>
+                    <p>Paracetamol is used for pain relief and fever. It is used to relieve pain in conditions like headache, muscle pain, or dental pain.</p>
+                  </div>
+                  <button class="add-to-cart" onclick="addToCart('Paracetamol')">Add to Cart</button>
+            </div>
+            <div class="Product-Card">
+                <img  class="Product-image"  src="/taxim.webp" alt="Pain relief tablets"/>
+                <div class="Product-info">
+                    <h3>Taxim-O 200</h3>
+                    <p>Taxim-O 200 Tablet is an antibiotic belonging that is used to treat a variety of bacterial infections.</p>
+                </div>
+                  <button class="add-to-cart" onclick="addToCart('taxim-o 200')">Add to Cart</button>
+                </div>
+                <div class="Product-Card">
+                    <img   class="Product-image" src="/zerodol.jpg" alt="Vitamin D bottles"/>
+                    <div class="Product-info">
+                        <h3>Zerodol P</h3>
+                        <p>Zerodol P Tablet is a pain-relieving medicine.It used for relieve muscle pain, back pain, toothache, or pain in the ear and throat.</p>
+                      
+                    </div>
+                    <button class="add-to-cart" onclick="addToCart('Zerodol')">Add to Cart</button>
+              
+                </div>
+                <div class="Product-Card">
+                    <img  class="Product-image" src="/allegra.png" alt="Cough syrups"/>
+                    <div class="Product-info">
+                    <h3>Allegra 120mg</h3>
+                        <p>Allegra 120mg Tablet is an anti-allergy medicine used in the treatment of allergic symptoms such as runny nose.</p>
+                </div>
+                <button class="add-to-cart" onclick="addToCart('Allegra 120mg')">Add to Cart</button>
+            </div>
+            <div class="Product-Card">
+                <img    class="Product-info" src="/clavam.webp" alt="Herbal teas"/>
+                <div class="Product-info">
+                    <h3>Clavam 625</h3>
+                    <p>Clavam 625 Tablet is an antibiotic that helps your body fight infections caused by bacteria.</p>
+                </div>
+                <button class="add-to-cart" onclick="addToCart('Clavam 625')">Add To Cart</button>
+            </div>
+            <div class="Product-Card">
+                <img   class="Product-image" src="/meftal.jpg" alt="First aid kits"/>
+                <div class="Product-info">
+                    <h3>Meftal-Spas </h3>
+          <p>Meftal-Spas Tablet used to treat abdominal pain by relieving spasms of the muscles in the stomach and intestines.</p>
+                </div>
+                <button class="add-to-cart" onclick="addToCart('Meftal-Spas')">Add to Cart</button>
+            </div>
+            <div class="Product-Card">
+                <img    class="Product-image"   src="/anafortan.jpg"  alt="First aid kits"/>
+                <div class="Product-info">
+                <h3> Anafortan 25mg/300mg</h3>
+          <p>Anafortan 25mg/300mg Tablet is a combination medicine used in the treatment of abdominal pain.</p>
+          </div>
+          <button class="add-to-cart"  onclick="addToCart('Anafortan 25mg/300mg')">Add to Cart</button>
+        </div>
+        <div class="Product-Card">
+            <img  class=" Product-image"src="/Cefuroxime.jpg" alt="First aid kits"/>
+           
+           <div class="Product-info"> <h3>Cefuroxime</h3>
+            <p>Cefuroxime is used in the treatment of bacterial infections,and used to prevent infections after surgery.</p>
+        </div>
+        <button class="add-to-cart"  onclick="addToCart('Cefuroxime')">Add To Cart</button>
+        </div>
+        <div class="Product-Card">
+            <img   class="product-image"   src ="/glimestar.jpg"  alt="First aid kits"/>
+            <div class="Product-info">
+                <h3>Glimestar-M 2 </h3>
+          <p>Glimestar-M 2 Tablet PR belongs to a category of medicines known as anti-diabetic drugs.</p>
+            </div>
+            <button class="add-to-cart" onclick="addToCart('Glimestar-M 2')">Add To Cart</button>
+        </div>
+        <div class="Product-Card">
+            <img class="product-image" src="/Vildagliptin.jpg" alt="First aid kits" />
+            <div class="Product-info">
+              <h3>Vildagliptin</h3>
+              <p>Vildagliptin is used along with diet and exercise to improve blood sugar control in adults with type 2 diabetes.</p>
+            </div>
+            <button class="add-to-cart" onclick="addToCart('Vildagliptin')">Add to Cart</button>
+          </div>
+        <div class="Product-Card">
+            <img    class ="Product-image" src="/Vildagliptin.jpg" alt="First aid kits">
+            <div class="Product-info">
+                <h3>Ondansetron</h3>
+                <p>Ondansetron is an antiemetic medication, that used in the brain that may cause nausea and vomiting.</p>
+              </div>
+              <button class="add-to-cart" onclick="addToCart('Vildagliptin')">Add To Cart</button>
+        </div>
+       
+        <div class="Product-Card">
+            <img  class="Product-image" src="/levo.jpeg" alt="First aid kits"/>
+            <div class="Product-info">
+                <h3>Levocetrizen 5mg  </h3>
+                <p>Levocetrizen 5mg  is used to treat various allergic conditions such as hay fever, conjunctivitis, some skin reactions such as eczema, hives.</p>
+              </div>
+              <button class="add-to-cart" onclick="addToCart('Levocetrizen 5mg')">Add To Cart</button>
+        </div>
+        <div class="Product-Card">
+            <img class="Product-image" src="/alpha.jpg" alt="First aid kits"/>
+            <div class="Product-info">
+                <h3>Alpha-Beta Arteether </h3>
+                <p>Alpha-Beta Arteether is used in the treatment of malaria. </p>
+              </div>
+           <button class="add-to-cart" onclick="addToCart('Alpha-Beta Arteether')">Add To Cart</button>
+        </div>
+       <div class="Product-Card">
+        <img class="Product-image" src="/avil.avif" alt="First aid kits"/>
+        <div class="Product-info">
+            <h3>Avil 50mg </h3>
+            <p>Avil 50mg Tablet is an antiallergic medication used to treat allergic conditions like drug rashes, allergic conjunctivitis, food allergy, etc.</p>
+          </div>
+          <button class="add-to-cart"onclick="addToCart('Avil 50mg')"> Add To Cart  </button>
+          </div>
+          <div class="Product-Card">
+            <img class="Product-image" src="/orasore.webp" alt="First aid kits"/>
+            <div class="Product-info">
+                <h3>Orasore Tab</h3>
+                <p>Provides complete treatment for mouth ulcers. Reduces inflammation, redness and swelling of mouth ulcers.Supplements vital vitamins for metabolism.</p>
+              </div>
+          <button class="add-to-cart" onclick="addToCart('Orasore Tab')"> Add To Cart </button>
+       </div>
+       <div class="Product-Card">
+        <img class="Product-image" src="/nobel.avif" alt="First aid kits"/>
+        <div class="Product-info">
+            <h3>Nobel Tablet MD </h3>
+            <p>Nobel Tablet MD is a pain-relieving medicine. It is taken to treat inflammatory conditions.</p>
+          </div>
+          <button class="add-to-cart" onclick="addToCart('Nobel Tablet MD')">Add To Cart</button>
+       </div>
+       <div class="Product-Card">
+        <img class="Product-image" src="/zen.webp" alt="First aid kits"/>
+        <div class="Product-info">
+            <h3>Zenflox-OZ </h3>
+            <p>Zenflox-OZ Tablet is a combination of two antibiotics. It is used in the treatment of bacterial and parasitic infections.</p>
+          </div>
+          <button class="add-to-cart"onclick="addToCart('Zenflox-OZ')">Add To Cart</button>
+       </div>
+       <div class="Product-Card">
+        <img class="Product-image" src="/neuro.webp" alt="First aid kits"/>
+        <div class="Product-info">
+            <h3>Neurobion Forte</h3>
+            <p>Neurobion Forte Tablet with Vitamin B12, It helps Manage Numbness and Tingling Sensation.</p>
+          </div>
+          <button class="add-to-cart" onclick="addToCart('Neurobion Forte')">Add to Cart</button>
+       </div>
+      <div class="Product-Card">
+        <img class="Product-image" src="/montila.jpg" alt="First aid kits"/>
+        <div class="Product-info">
+            <h3>Montina-L </h3>
+            <p>Montina-L tablet used in runny nose, stuffy nose, sneezing, itching, swelling, watery eyes and congestion or stuffiness.</p>
+          </div>
+          <button class="add-to-cart" onclick="addToCart('Montina-L')">Add To Cart</button>
+      </div>
+      <div class="Product-Card">
+        <img class="Product-image" src="/aciloc.webp" alt="First aid kits"/>
+        <div class="Product-info">
+            <h3>Aciloc 300 </h3>
+            <p>Aciloc 300 Tablet is a medicine that reduces the amount of acid your stomach makes.</p>
+          </div>
+          <button class="add-to-cart"onclick="addToCart('Aciloc 300')">Add To Cart</button>
+      </div>
+        </div>
+    </section>
+    <section id="cart" style="margin: top 50px;">
+        <h2 style="text-align: center; color: rgb(132, 8, 132);">Your Cart</h2>
+<div id="cart-items" style="max: width 800px; margin: 0 ,auto; padding :10px; background-color:#fff; background: radius 8px;box-shadow: 0 0 10px rgba(0,0,0,0.1);">
+    <p>Oops! Your cart is empty.</p></div>
+    </section>
+    <section id="about" style="margin-top: 50px;">
+        <h2 style="text-align:center; color: rgb(132, 8, 132);">Medicare: Your Favourite Online Pharmacy!</h2>
+    <p style="max-width: 1120px; margin: 20px auto; font-size: 1.05rem; line-height: 1.5; color: #444;">
+        Medicare is India’s leading online chemist with huge amount medicines available at the best prices. It’s your one-stop destination for healthcare products including over-the-counter medicines, healthcare devices, and Ayurvedic or homeopathic remedies.
+        Medicare Pharmacy has been committed to providing quality healthcare products and exceptional customer service since 2004. Our knowledgeable staff is here to help you find the right medicines, supplements, and wellness products tailored to your needs. Your health is our priority.
+    </p>
+    </section>
+    <div class="features">
+        <div class="feature">
+            <img src="/rel.jpg" alt="Reliable">
+            <h3>"Reliable"</h3>
+            <p>All products displayed on HealthPlus are procured from verified and licensed pharmacies. All labs listed on the platform are accredited.</p>
+        </div>
+        <div class="feature">
+            <img src="/secu.jpg" alt="Secure">
+            <h3>Secure</h3>
+            <p>HealthPlus uses Secure Sockets Layer (SSL) 128-bit encryption and is Payment Card Industry Data Security Standard (PCI DSS) compliant.</p>
+ </div>
+    <div class="feature">
+        <img src="/walle.png" alt="Affordable">
+        <h3>"Affordable"</h3>
+        <p>Find affordable medicine substitutes, save up to 50% on health products, up to 80% off on lab tests and free doctor consultations.</p>
+    </div>
+    </div>
+    <section id="Contact" style="margin-top: 50px;">
+        <h2 style="text-align: center; color:rgb(132, 8, 132);">Contact Us</h2>
+        <div style="max-width: 500px; margin:20px , auto ;font: size 1rem;color:#444;">
+            <p><strong>Address:</strong>Shop No:28, Rajura, chndrapur 825001</p>
+            <p><strong>Phone:</strong>7279584239</p>
+            <p><strong>Email</strong>medicare@gmail.com</p>
+        </div>
+    </section>
+</main>
+<footer>
+    <p> &copy; 2025 Medicare Pharmacy.All rights reserved. All medicines are dispensed in compliance with the Drugs and Cosmetics Act, 1940 and Drugs and Cosmetics Rules, 1945. Design by Mohini Daf. We do not process requests for Schedule X and habit forming drugs.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
